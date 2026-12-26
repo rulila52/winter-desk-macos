@@ -8,7 +8,7 @@ Requires macOS 13+.
 
 ### Prebuilt release (no developer tools)
 
-Download the ZIP for your Mac from [GitHub Releases](https://github.com/rulila52/winter-desk/releases): arm64 for Apple Silicon, x86_64 for Intel. Extract it and run:
+Download the ZIP for your Mac from [GitHub Releases](https://github.com/rulila52/winter-desk-macos/releases): arm64 for Apple Silicon, x86_64 for Intel. Extract it and run:
 
 ```bash
 bash install.sh
